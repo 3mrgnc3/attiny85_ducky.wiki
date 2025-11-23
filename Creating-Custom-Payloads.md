@@ -1,5 +1,3 @@
-# Creating Custom Payloads
-
 This guide describes how to create custom keystroke injection payloads for the Digispark ATTiny85. Whether you're automating tasks, testing security, or learning about USB HID devices, this guide covers everything from basic to advanced payload development.
 
 ## Understanding the Basics
