@@ -104,12 +104,6 @@ keyboard.println("echo Hello World");
 // Output: echo Hello World<Enter>
 ```
 
-**`keyboard.write(char)`** - Type a single character
-```cpp
-keyboard.write('A');
-keyboard.write('!');
-```
-
 ### Special Keys
 
 **`keyboard.sendKeyStroke(key)`** - Press a single key
