@@ -218,6 +218,7 @@ void loop() {
 ```cpp
 #include <Arduino.h>
 #include <DigiKeyboardMultilang.h>
+#include <extendedLanguages.h> 
 
 DigiKeyboardMultilang keyboard(lang_us);
 
@@ -273,6 +274,7 @@ void loop() {
 ```cpp
 #include <Arduino.h>
 #include <DigiKeyboardMultilang.h>
+#include <extendedLanguages.h> 
 
 DigiKeyboardMultilang keyboard(lang_us);
 
@@ -450,6 +452,7 @@ keyboard.delay(1000);
 ```cpp
 #include <Arduino.h>
 #include <DigiKeyboardMultilang.h>
+#include <extendedLanguages.h> 
 
 DigiKeyboardMultilang keyboard(lang_us);
 
@@ -477,6 +480,7 @@ void loop() {
 ```cpp
 #include <Arduino.h>
 #include <DigiKeyboardMultilang.h>
+#include <extendedLanguages.h> 
 
 DigiKeyboardMultilang keyboard(lang_us);
 
@@ -507,6 +511,7 @@ void loop() {
 ```cpp
 #include <Arduino.h>
 #include <DigiKeyboardMultilang.h>
+#include <extendedLanguages.h> 
 
 DigiKeyboardMultilang keyboard(lang_us);
 
@@ -536,6 +541,7 @@ void loop() {
 ```cpp
 #include <Arduino.h>
 #include <DigiKeyboardMultilang.h>
+#include <extendedLanguages.h> 
 
 DigiKeyboardMultilang keyboard(lang_us);
 
