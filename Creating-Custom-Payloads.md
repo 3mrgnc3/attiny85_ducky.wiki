@@ -55,10 +55,11 @@ void loop() {
 }
 ```
 
-**Note about comment markers:** All example payloads use the comment lines 
- `// --- THE HID INJECTION STARTS HERE ---` & `// --- THE HID INJECTION ENDS HERE ---` to clearly identify where the actual payload code begins and ends. 
+**Note about comment markers:** All example payloads use the comment lines below to clearly identify where the actual payload code begins and ends. 
  
- When customizing from the example payloads, you can modify only the code between these markers while preserving LED control and initialization code outside them to keep the same basic structure and behavior.
+`// --- THE HID INJECTION STARTS HERE ---` & `// --- THE HID INJECTION ENDS HERE ---` 
+
+When customizing from the example payloads, you can modify only the code between these markers while preserving LED control and initialization code outside them to keep the same basic structure and behaviour.
 
 ### Essential Components
 
