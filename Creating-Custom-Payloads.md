@@ -1,3 +1,6 @@
+
+
+
 This guide describes how to create custom keystroke injection payloads for the Digispark ATTiny85. Whether you're automating tasks, testing security, or learning about USB HID devices, this guide covers everything from basic to advanced payload development.
 
 ## Understanding the Basics
@@ -10,6 +13,9 @@ A **payload** is the code that runs on your Digispark when it's plugged into a t
 - Type text
 - Navigate menus
 - Automate tasks
+
+![rev3_board](https://raw.githubusercontent.com/3mrgnc3/attiny85_ducky/main/images/rev3.png)
+
 
 ### Anatomy of a Payload
 
