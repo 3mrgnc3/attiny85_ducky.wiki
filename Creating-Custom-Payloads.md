@@ -1,7 +1,5 @@
 
-
-
-This guide describes how to create custom keystroke injection payloads for the Digispark ATTiny85. Whether you're automating tasks, testing security, or learning about USB HID devices, this guide covers everything from basic to advanced payload development.
+This guide describes how to create custom DuckyScript keystroke injection payloads for the Digispark ATTiny85. Whether you're automating tasks, testing security, or learning about USB HID devices, this guide covers everything from basic to advanced payload development.
 
 ## Understanding the Basics
 
@@ -79,7 +77,7 @@ REM   PROD_xxx     - Product name
 REM   SERIAL_xxx   - Serial number (hex)
 ```
 
-**Note:** ATTACKMODE is parsed at build time and generates USB configuration. The ATTiny85 cannot change USB identity at runtime. See [docs/ATTACKMODE.md](../docs/ATTACKMODE.md) for details.
+**Note:** ATTACKMODE is parsed at build time and generates USB configuration. The ATTiny85 cannot change USB MicronNcleus Bootloader identity at initial runtime. See [docs/ATTACKMODE.md](https://github.com/3mrgnc3/attiny85_ducky/blob/main/docs/ATTACKMODE.md#duckyscript-attackmode-command) for details.
 
 #### Constants (DEFINE)
 ```
@@ -256,13 +254,11 @@ REM   keyboard.println(F("ID3: 5c9d2a7f"));
 
 ### ❌ NOT Supported (ATTiny85 Limitations)
 
-The following DuckyScript features are **not supported** on the ATTiny85 Ducky due to hardware and memory constraints:
+The following DuckyScript features are **not supported** currently on the ATTiny85 Ducky due to hardware and memory constraints:
 
 #### Advanced Language Features
 ```
 REM_BLOCK / END_REM            ❌ Block comments
-STRING / END_STRING blocks      ❌ Multi-line string blocks  
-STRINGLN / END_STRINGLN blocks  ❌ Multi-line stringln blocks
 ```
 
 #### Attack Mode Features
@@ -544,12 +540,16 @@ This overwrites `src/main.cpp` with the compiled payload.
    ```bash
    platformio run --target upload
    ```
-   *Insert Digispark when prompted (within 60 seconds)*
+   *After running the command, Insert Digispark when prompted (within 60 seconds)*
 
 4. **Test the payload:**
    - Unplug and replug the ATTiny85
    - Payload executes automatically
    - Built-in LED lights during execution
+
+5. Optionally install USBDeview from NirSoft
+   - https://www.nirsoft.net/utils/usb_devices_view.html
+   - Very useful do debug VID/PID injection issues
 
 ---
 
@@ -716,6 +716,7 @@ Found a bug in the compiler? Want to add support for more DuckyScript commands?
 
 ## Other Resources
 
+- ***No 1 is the OG Hak5 USB Rubber Ducky over at Hak5.org* https://hak5.org/collections/home2/products/usb-rubber-ducky
 - **DigiKeyboard Documentation:** https://github.com/digistump/DigistumpArduino
 - **USB HID Keycodes:** https://www.usb.org/sites/default/files/documents/hut1_12v2.pdf
 - **Arduino Language Reference:** https://www.arduino.cc/reference/en/
