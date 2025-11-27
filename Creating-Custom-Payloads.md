@@ -43,7 +43,7 @@ GUI r
 STRINGLN notepad
 ```
 
-**See [docs/ATTACKMODE.md](../docs/ATTACKMODE.md) for complete documentation.**
+**See [docs/ATTACKMODE.md](https://github.com/3mrgnc3/attiny85_ducky/blob/main/docs/ATTACKMODE.md#duckyscript-attackmode-command) for complete documentation.**
 
 ## Supported DuckyScript Commands
 
