@@ -716,7 +716,7 @@ Found a bug in the compiler? Want to add support for more DuckyScript commands?
 
 ## Other Resources
 
-- **No 1 is still the OG Hak5 USB Rubber Ducky over at Hak5.org** https://hak5.org/collections/home2/products/usb-rubber-ducky
+- **No 1. is still the OG Hak5 USB Rubber Ducky over at Hak5.org** https://hak5.org/collections/home2/products/usb-rubber-ducky
 - **DigiKeyboard Documentation:** https://github.com/digistump/DigistumpArduino
 - **USB HID Keycodes:** https://www.usb.org/sites/default/files/documents/hut1_12v2.pdf
 - **Arduino Language Reference:** https://www.arduino.cc/reference/en/
